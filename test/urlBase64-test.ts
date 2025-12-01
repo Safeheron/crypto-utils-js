@@ -21,7 +21,7 @@ describe('UrlBase64', function () {
             let urlBase64_2 = UrlBase64.fromCryptoJSBytes(cryptojsBytes_2)
             console.log("urlBase64  : ", urlBase64)
             console.log("urlBase64_2: ", urlBase64_2)
-            assert.strictEqual(cryptojsBytes, cryptojsBytes)
+            assert.strictEqual(cryptojsBytes.toString(), cryptojsBytes_2.toString())
             assert.strictEqual(urlBase64, urlBase64_2)
 
             const rHex_2 = Hex.fromCryptoJSBytes(cryptojsBytes_2)
@@ -45,7 +45,7 @@ describe('UrlBase64', function () {
             let urlBase64_2 = UrlBase64.fromBytes(bytes_2)
             console.log("urlBase64  : ", urlBase64)
             console.log("urlBase64_2: ", urlBase64_2)
-            assert.strictEqual(bytes, bytes)
+            assert.strictEqual(Buffer.from(bytes).equals(Buffer.from(bytes_2)), true)
             assert.strictEqual(urlBase64, urlBase64_2)
 
             const rHex_2 = Hex.fromBytes(bytes_2)
