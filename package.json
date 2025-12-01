@@ -1,6 +1,6 @@
 {
   "name": "@safeheron/crypto-utils",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "description": "Hex Encoder; UrlBase64 Encoder; ",
   "keywords": [
     "Hex",
